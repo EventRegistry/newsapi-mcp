@@ -60,10 +60,13 @@ jobs:
         run: npm run build:bundle
 
       - name: Publish
-        run: npm publish --provenance
+        # a version like 3.0.0-beta.0 must not become npm's default install
+        run: npm publish --provenance --tag ${{ contains(inputs.tag || github.ref_name, '-') && 'beta' || 'latest' }}
 
   skills:
     needs: test
+    # a beta has no GitHub release to attach the zips to
+    if: ${{ !contains(inputs.tag || github.ref_name, '-') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
