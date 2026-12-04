@@ -1,6 +1,6 @@
 {
   "name": "newsapi-mcp",
-  "version": "3.0.0-beta.0",
+  "version": "2.4.0-beta.0",
   "description": "NewsAPI.ai MCP Server: connects AI assistants to NewsAPI.ai, a news API developed and operated by Event Registry.",
   "author": "Event Registry d.o.o.",
   "contributors": [
