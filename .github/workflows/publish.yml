@@ -60,7 +60,7 @@ jobs:
         run: npm run build:bundle
 
       - name: Publish
-        # a version like 3.0.0-beta.0 must not become npm's default install
+        # a version like 2.4.0-beta.0 must not become npm's default install
         run: npm publish --provenance --tag ${{ contains(inputs.tag || github.ref_name, '-') && 'beta' || 'latest' }}
 
   skills:

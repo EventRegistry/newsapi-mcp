@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-### Breaking changes
+### Plugin changes
 
 - **Plugin skills come from the server** — The plugin no longer ships its own copy of the research skills. They need Claude Code 2.1.331 or later, and they run as `/plugin_newsapi_newsapi:<skill>` instead of `/newsapi:<skill>`
 

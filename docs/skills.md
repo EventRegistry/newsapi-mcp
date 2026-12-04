@@ -43,7 +43,7 @@ twice. The first news question prompts you to log in with your Event Registry ac
 Adding the hosted server yourself (`claude mcp add --transport http newsapi
 https://mcp.newsapi.ai/mcp`) gives the eight served skills under whatever name you chose
 (`mcp__newsapi__<tool>` for a server named `newsapi`). The [local server](local-server.md)
-serves them from version 3.0.0, for now the beta: `npx -y newsapi-mcp@beta`. The
+serves them from version 2.4.0, for now the beta: `npx -y newsapi-mcp@beta`. The
 shared rules tell Claude to use whichever server is connected and logged in.
 
 A served skill runs as `/<server>:<skill>`, and Claude can also run it when you ask for it:
@@ -104,7 +104,7 @@ Claude Desktop connectors do not receive served skills, and claude.ai can import
 zip as well. Every release attaches the skills as zips, which import one
 skill per zip: `newsapi-<skill>.zip` for each skill, and `newsapi-skills-<version>.zip`
 holding them all. Release 2.3.0 has the six skills of the plugin; `briefing` and `timeline`
-come with 3.0.0. Download them from the
+come with 2.4.0. Download them from the
 [latest release](https://github.com/EventRegistry/newsapi-mcp/releases/latest), or build
 them with `npm run build:skills` (output in `dist/skills/`).
 
